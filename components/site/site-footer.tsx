@@ -1,0 +1,3 @@
+export function SiteFooter() {
+  return <footer className="border-t border-border"><div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-10 sm:flex-row"><div className="flex items-center gap-2 text-sm font-medium"><span className="flex size-7 items-center justify-center rounded-lg bg-gradient-brand text-xs font-bold">AF</span>Alexis Flores</div><p className="text-center text-sm text-muted-foreground">Fraud Intelligence · Data Analytics · Risk Strategy</p><p className="text-sm text-muted-foreground">© {new Date().getFullYear()} Alexis Flores</p></div></footer>
+}
