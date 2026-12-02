@@ -1,6 +1,6 @@
 # Alexis Flores — portfólio
 
-Portfólio profissional desenvolvido com Next.js, React, TypeScript e Tailwind CSS.
+Portfólio pessoal de Al3xFlores, desenvolvido com Next.js, React, TypeScript e Tailwind CSS.
 
 ## Executar localmente
 
